@@ -22,7 +22,7 @@ const PHOTO_2 = "https://lh3.googleusercontent.com/pw/AP1GczMvkQSkHjtuEyq7yY8DvS
 const PHOTO_3 = "https://lh3.googleusercontent.com/pw/AP1GczOaE41s6IvdV8rpWs8sj3_9lcNHxNHlm11iYLuYS7CCuy-0li47TzO-VjdQQdJZK2_AOxGNVUFG7z0qTp-nOTCp9xgN9XDHJCLVf2lE3vd7PlXnmog=w1200";
 const PHOTO_4 = "https://lh3.googleusercontent.com/pw/AP1GczPSY1Gi3wwIlndylFCaWisAELF0f_XsqlsqR13d1KkrhGz5TwzfDDSSxtYpZKhlDjWjdOCsZOgs9SbULnj-psm9QswHU3TRNr9XUctHZ1u-1gOzpZ4=w2048";
 const PHOTO_5 = "https://lh3.googleusercontent.com/pw/AP1GczN28ygvEWkJbVmyN7XJ8yuBVVXqD2ZlKdJaKvdYa9X92FIs8BeP5FK4fGN2ZdVsBJH2POlK6bUozfMYXewI2isFVAWcqHgksDzdtm2CxHXEj-lPXlU=s0";
-const PHOTO_6 = "";
+const PHOTO_6 = "https://lh3.googleusercontent.com/pw/AP1GczO_V6iQ9D3YMpMntdmWM2Vy08F78X08xrkzQ--b4DULj4yl3VUQ-Wp51-ZQBv9t1dsGIx1Kxx3y155orR1pnju8sGjOG0IMlr41cjGRhWafImGLEkY=s0";
 
 /* ---------- Product catalogue ---------- */
 
