@@ -6,7 +6,7 @@
 /* ---------- Store configuration ---------- */
 const STORE = {
   orderWhatsApp: "94766902971",      // product orders
-  contactWhatsApp: "94713472910",    // general contact
+  contactWhatsApp: "94766902971",    // general contact
   fallbackImage: "images/placeholder.svg",
 };
 
