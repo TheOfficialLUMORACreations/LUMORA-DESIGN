@@ -18,7 +18,7 @@ const STORE = {
    To guarantee photos always display, replace the values below with direct
    image URLs (e.g. https://i.imgur.com/xxxx.jpg) — one change per product. */
 const PHOTO_1 = "https://lh3.googleusercontent.com/pw/AP1GczP2rUeSXgzdN7V_ywW95go6GdVAP47A3MCfC2D7gFSmLrTKrQU0HGBSCRwwN9rySPoxM8pyFQQ0tYeNXs89HdNrFd7pTXs5pjr_ob2dPOZ0hWPQD-A=w2048";
-const PHOTO_2 = "https://photos.google.com/share/AF1QipOIDiblWu6bQQN5h6UNsCBuzs5Trqh-JbtET8egSbmJGVN3lskY7D-RXiYzCZp2dw?key=RHpvQXk0TE45dWZ6bU13dDVVUi0tVXdKSVNfSFBn";
+const PHOTO_2 = "https://lh3.googleusercontent.com/pw/AP1GczPSY1Gi3wwIlndylFCaWisAELF0f_XsqlsqR13d1KkrhGz5TwzfDDSSxtYpZKhlDjWjdOCsZOgs9SbULnj-psm9QswHU3TRNr9XUctHZ1u-1gOzpZ4=w2048";
 const PHOTO_3 = "https://lh3.googleusercontent.com/pw/AP1GczOaE41s6IvdV8rpWs8sj3_9lcNHxNHlm11iYLuYS7CCuy-0li47TzO-VjdQQdJZK2_AOxGNVUFG7z0qTp-nOTCp9xgN9XDHJCLVf2lE3vd7PlXnmog=w1200";
 const PHOTO_4 = "https://lh3.googleusercontent.com/pw/AP1GczPSY1Gi3wwIlndylFCaWisAELF0f_XsqlsqR13d1KkrhGz5TwzfDDSSxtYpZKhlDjWjdOCsZOgs9SbULnj-psm9QswHU3TRNr9XUctHZ1u-1gOzpZ4=w2048";
 const PHOTO_5 = "https://lh3.googleusercontent.com/pw/AP1GczN28ygvEWkJbVmyN7XJ8yuBVVXqD2ZlKdJaKvdYa9X92FIs8BeP5FK4fGN2ZdVsBJH2POlK6bUozfMYXewI2isFVAWcqHgksDzdtm2CxHXEj-lPXlU=s0";
